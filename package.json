@@ -1,0 +1,21 @@
+{
+  "name": "company-homepage",
+  "version": "1.0.0",
+  "description": "Professional Company Homepage built with HTML, CSS, and Vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node build.js",
+    "start": "node serve.js"
+  },
+  "keywords": [
+    "company",
+    "homepage",
+    "responsive",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "kdk5958",
+  "license": "MIT"
+}

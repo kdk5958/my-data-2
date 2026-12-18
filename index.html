@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>넥서스 테크 (NEXUS TECH) | 혁신적인 기업 IT 솔루션 파트너</title>
+  <meta name="description" content="넥서스 테크는 클라우드 인프라, 맞춤형 엔터프라이즈 소프트웨어, IT 컨설팅을 제공하는 신뢰받는 비즈니스 테크놀로지 파트너입니다.">
+  <meta name="keywords" content="넥서스테크, IT솔루션, 클라우드인프라, 소프트웨어개발, IT컨설팅">
+  <meta property="og:title" content="넥서스 테크 (NEXUS TECH) | 엔터프라이즈 IT 솔루션">
+  <meta property="og:description" content="신뢰와 기술로 기업의 내일을 혁신합니다. 클라우드, 소프트웨어, IT 컨설팅 전문 기업.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b192c'/><path d='M30 70 L50 30 L70 70 Z' fill='none' stroke='%2338bdf8' stroke-width='8'/><circle cx='50' cy='30' r='6' fill='%23ffffff'/></svg>">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- 상단 네비게이션 헤더 -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo" aria-label="넥서스 테크 홈으로 이동">
+        <svg class="brand-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#0B192C"/>
+          <path d="M12 28L20 12L28 28" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M15 23H25" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="20" cy="12" r="2.5" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-text">NEXUS<span class="brand-highlight">TECH</span></span>
+      </a>
+
+      <!-- 데스크톱 메뉴 -->
+      <nav class="desktop-nav" aria-label="주 메뉴">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">홈</a></li>
+          <li><a href="#about" class="nav-link">회사소개</a></li>
+          <li><a href="#services" class="nav-link">주요 서비스</a></li>
+          <li><a href="#contact" class="nav-link">고객문의</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:02-1234-5678" class="btn btn-header-contact" title="전화 상담 연결">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span class="header-phone-text">02-1234-5678</span>
+        </a>
+
+        <!-- 모바일 햄버거 토글 버튼 -->
+        <button class="mobile-menu-toggle" id="menuToggle" aria-label="모바일 메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 모바일 슬라이드 드로어 메뉴 -->
+    <div class="mobile-nav-drawer" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <ul class="mobile-nav-links">
+          <li><a href="#hero" class="mobile-nav-link">홈</a></li>
+          <li><a href="#about" class="mobile-nav-link">회사소개</a></li>
+          <li><a href="#services" class="mobile-nav-link">주요 서비스</a></li>
+          <li><a href="#contact" class="mobile-nav-link">고객문의</a></li>
+        </ul>
+        <div class="mobile-quick-contacts">
+          <p class="quick-title">직접 문의하기</p>
+          <a href="tel:02-1234-5678" class="btn btn-primary btn-block">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            전화 연결 (02-1234-5678)
+          </a>
+          <a href="mailto:contact@nexustech.kr" class="btn btn-outline-white btn-block">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            이메일 문의 보내기
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 백드롭 오버레이 (모바일 메뉴 열림 시) -->
+  <div class="mobile-backdrop" id="mobileBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="badge-hero">Enterprise Technology Partner</div>
+          <h1 class="hero-title">
+            신뢰와 기술로<br>
+            <span class="text-gradient">기업의 내일을 혁신합니다</span>
+          </h1>
+          <p class="hero-description">
+            넥서스 테크는 고가용성 클라우드 아키텍처 구축부터 비즈니스 맞춤형 소프트웨어,
+            체계적인 IT 컨설팅까지 고객 기업의 디지털 경쟁력을 극대화하는 종합 솔루션을 제공합니다.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#services" class="btn btn-primary btn-lg">주요 서비스 확인</a>
+            <a href="#contact" class="btn btn-secondary btn-lg">문의하기</a>
+          </div>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <div class="metric-number">99.98%</div>
+            <div class="metric-label">인프라 가동률 보장</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">180+</div>
+            <div class="metric-label">성공적인 프로젝트 완수</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">12년+</div>
+            <div class="metric-label">엔터프라이즈 기술 노하우</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 회사 소개 섹션 -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">ABOUT US</span>
+          <h2 class="section-title">비즈니스 성공을 견인하는 신뢰의 기술 파트너</h2>
+          <div class="section-title-line"></div>
+          <p class="section-subtitle">
+            넥서스 테크는 기술의 본질인 '안정성'과 '확장성'에 집중합니다.<br>
+            고객사의 비즈니스 성장 속도에 발맞추어 최적화된 디지털 솔루션을 설계하고 구축합니다.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-card">
+            <h3 class="about-card-title">우리가 추구하는 가치</h3>
+            <p class="about-paragraph">
+              단순한 시스템 납품을 넘어 고객사의 비즈니스 과제를 함께 고민하는 동반자가 되고자 합니다.
+              복잡한 최신 기술을 무조건 적용하기보다 비즈니스 목표에 가장 부합하고 실질적인 비용 절감과
+              업무 효율을 이끌어내는 실용적인 기술 전략을 제시합니다.
+            </p>
+            <p class="about-paragraph">
+              금융, 제조, 커머스, 공공 등 다양한 산업군의 프로젝트 경험을 축적한 전문가 그룹이
+              프로젝트 시작부터 사후 관리까지 전 과정을 책임집니다.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon">✓</div>
+                <div>
+                  <strong>엄격한 코드 및 아키텍처 품질 검증</strong>
+                  <p>국제 표준 가이드라인을 준수하는 체계적인 개발 파이프라인 운영</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">✓</div>
+                <div>
+                  <strong>투명한 소통과 약속 이행</strong>
+                  <p>일정 준수율 100%를 목표로 하는 명확한 마일스톤 및 정기 리포팅</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-values-wrapper">
+            <div class="value-box">
+              <div class="value-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div class="value-body">
+                <h4>신뢰와 보안 (Trust & Security)</h4>
+                <p>기업의 핵심 자산인 데이터 보호를 최우선으로 고려하며 철저한 보안 원칙을 모든 솔루션의 기본으로 삼습니다.</p>
+              </div>
+            </div>
+
+            <div class="value-box">
+              <div class="value-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="value-body">
+                <h4>기술 전문성 (Technical Excellence)</h4>
+                <p>풍부한 현장 실무 경험을 갖춘 엔지니어링 인력이 고도화된 아키텍처와 최적화된 코드를 보증합니다.</p>
+              </div>
+            </div>
+
+            <div class="value-box">
+              <div class="value-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div class="value-body">
+                <h4>고객 중심 혁신 (Customer Focus)</h4>
+                <p>고객사의 환경과 요구에 맞춤화된 접근 방식으로 불필요한 비용을 줄이고 운영 효율성을 극대화합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 서비스 3개 섹션 -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">OUR SERVICES</span>
+          <h2 class="section-title">비즈니스를 성장시키는 핵심 3대 서비스</h2>
+          <div class="section-title-line"></div>
+          <p class="section-subtitle">
+            기업의 규모와 요구사항에 최적화된 3가지 전문 IT 서비스를 만나보세요.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 서비스 1 -->
+          <article class="service-card">
+            <div class="service-badge">SERVICE 01</div>
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">클라우드 & 인프라 구축</h3>
+            <p class="service-summary">
+              AWS, Azure, 하이브리드 클라우드 환경을 고려한 맞춤형 고가용성 인프라 설계 및 구축 서비스입니다.
+            </p>
+            <ul class="service-features">
+              <li>
+                <span class="check-dot"></span>
+                <span>무중단 클라우드 마이그레이션 아키텍처</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>오토스케일링 및 고가용성(HA) 구성</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>인프라 비용 최적화(FinOps) 진단</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>모니터링 및 실시간 장애 경보 체계 구축</span>
+              </li>
+            </ul>
+            <div class="service-action">
+              <a href="mailto:contact@nexustech.kr?subject=[문의] 클라우드 인프라 구축 상담" class="service-link">
+                이 서비스 문의하기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 서비스 2 -->
+          <article class="service-card highlighted">
+            <div class="popular-ribbon">가장 많이 찾는 서비스</div>
+            <div class="service-badge">SERVICE 02</div>
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">맞춤형 소프트웨어 개발</h3>
+            <p class="service-summary">
+              업무 생산성을 획기적으로 향상시키는 기업 맞춤형 웹/모바일 애플리케이션 및 내부 업무 시스템 개발입니다.
+            </p>
+            <ul class="service-features">
+              <li>
+                <span class="check-dot"></span>
+                <span>반응형 사내 인트라넷 & 관리자 대시보드</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>ERP, CRM 등 기간계 시스템 연동 및 API 개발</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>반복 수작업을 자동화하는 업무 워크플로우 솔루션</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>철저한 단위 테스트 및 단계별 QA 검증</span>
+              </li>
+            </ul>
+            <div class="service-action">
+              <a href="mailto:contact@nexustech.kr?subject=[문의] 맞춤형 소프트웨어 개발 상담" class="service-link">
+                이 서비스 문의하기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 서비스 3 -->
+          <article class="service-card">
+            <div class="service-badge">SERVICE 03</div>
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">IT 컨설팅 & 상시 유지보수</h3>
+            <p class="service-summary">
+              시스템 아키텍처 진단, 보안 취약점 점검 및 연중무휴 안정적인 운영을 보장하는 전문 유지관리 서비스입니다.
+            </p>
+            <ul class="service-features">
+              <li>
+                <span class="check-dot"></span>
+                <span>현행 시스템 기술 부채 진단 및 개선 로드맵 수립</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>주기적 보안 패치 및 데이터베이스 백업 정책 점검</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>긴급 장애 발생 시 전담 엔지니어 신속 대응 (SLA 보장)</span>
+              </li>
+              <li>
+                <span class="check-dot"></span>
+                <span>월간 성능 리포트 및 운영 최적화 제안 제공</span>
+              </li>
+            </ul>
+            <div class="service-action">
+              <a href="mailto:contact@nexustech.kr?subject=[문의] IT 컨설팅 및 유지보수 상담" class="service-link">
+                이 서비스 문의하기
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 문의 영역 섹션 (이메일 & 전화 링크만 사용, DB/로그인/AI 제외) -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center light-theme">
+          <span class="section-tag light">CONTACT US</span>
+          <h2 class="section-title text-white">비즈니스 상담 및 프로젝트 문의</h2>
+          <div class="section-title-line light"></div>
+          <p class="section-subtitle text-white-muted">
+            복잡한 회원가입 절차 없이 전화나 이메일로 바로 문의하실 수 있습니다.<br>
+            전문 엔지니어가 영업일 기준 24시간 이내에 친절하게 안내해 드립니다.
+          </p>
+        </div>
+
+        <div class="contact-cards-container">
+          <!-- 전화 문의 카드 -->
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <h3 class="contact-method-title">전화 상담</h3>
+            <p class="contact-method-desc">급한 문의나 즉각적인 상담이 필요하신 경우 전화 주시면 전문 상담원이 안내해 드립니다.</p>
+            <div class="contact-value-display">
+              <span class="value-text" id="phoneValue">02-1234-5678</span>
+            </div>
+            <div class="contact-buttons-group">
+              <a href="tel:02-1234-5678" class="btn btn-primary btn-block">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                전화 바로 걸기
+              </a>
+              <button type="button" class="btn btn-outline copy-btn" data-copy="02-1234-5678" aria-label="전화번호 복사">
+                번호 복사
+              </button>
+            </div>
+            <div class="contact-meta-info">
+              <span>운영 시간: 평일 09:00 ~ 18:00</span>
+              <span>(점심시간 12:00 ~ 13:00 / 주말 및 공휴일 휴무)</span>
+            </div>
+          </div>
+
+          <!-- 이메일 문의 카드 -->
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3 class="contact-method-title">이메일 문의</h3>
+            <p class="contact-method-desc">제안요청서(RFP), 상세 기술 사양, 견적 문의 등을 편하게 이메일로 보내주세요.</p>
+            <div class="contact-value-display">
+              <span class="value-text" id="emailValue">contact@nexustech.kr</span>
+            </div>
+            <div class="contact-buttons-group">
+              <a href="mailto:contact@nexustech.kr?subject=[프로젝트 문의] 넥서스 테크 홈페이지를 통한 문의" class="btn btn-primary btn-block">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                이메일 작성하기
+              </a>
+              <button type="button" class="btn btn-outline copy-btn" data-copy="contact@nexustech.kr" aria-label="이메일 주소 복사">
+                주소 복사
+              </button>
+            </div>
+            <div class="contact-meta-info">
+              <span>회신 시간: 접수 후 24시간 이내 담당자 배정</span>
+              <span>상세한 요구사항과 첨부파일 전달 가능</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 오피스 위치 및 안내 -->
+        <div class="office-info-bar">
+          <div class="office-item">
+            <svg class="office-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>서울특별시 강남구 테헤란로 123 넥서스타워 10층</span>
+          </div>
+          <div class="office-divider">|</div>
+          <div class="office-item">
+            <svg class="office-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+            <span>사업자등록번호: 123-45-67890</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-text">NEXUS<span class="brand-highlight">TECH</span></div>
+          <p class="footer-tagline">신뢰와 기술로 기업의 내일을 혁신하는 엔터프라이즈 파트너</p>
+        </div>
+        <div class="footer-nav">
+          <a href="#hero">홈</a>
+          <a href="#about">회사소개</a>
+          <a href="#services">주요 서비스</a>
+          <a href="#contact">고객문의</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 NEXUS TECH. All rights reserved.</p>
+        <p class="footer-links">
+          <span>개인정보처리방침</span>
+          <span class="dot">·</span>
+          <span>이용약관</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 복사 완료 토스트 알림창 -->
+  <div class="toast-notification" id="toastNotification" role="alert" aria-live="polite">
+    클립보드에 복사되었습니다!
+  </div>
+
+  <!-- 맨 위로 가기 버튼 -->
+  <button class="back-to-top" id="backToTop" aria-label="페이지 상단으로 이동">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
