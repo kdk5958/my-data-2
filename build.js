@@ -47,12 +47,15 @@ check('HTML structure and requirements', () => {
     throw new Error('Missing responsive viewport meta tag');
   }
 
-  // Check required sections: Top Menu, Company Intro, 3 Services, Contact
+  // Check required sections: Top Menu, Company Intro, 3 Services, Contact, Data Report
   if (!htmlContent.includes('id="about"') && !htmlContent.includes('class="about"')) {
     throw new Error('Missing Company Introduction (About Us) section');
   }
   if (!htmlContent.includes('id="services"') && !htmlContent.includes('class="services"')) {
     throw new Error('Missing Services section');
+  }
+  if (!htmlContent.includes('id="report"') && !htmlContent.includes('class="report"')) {
+    throw new Error('Missing Data Analysis Report section');
   }
   if (!htmlContent.includes('id="contact"') && !htmlContent.includes('class="contact"')) {
     throw new Error('Missing Contact section');
@@ -100,6 +103,18 @@ check('Static build bundle generation (dist/)', () => {
 
   for (const file of requiredFiles) {
     fs.copyFileSync(path.join(__dirname, file), path.join(distDir, file));
+  }
+
+  const dataDir = path.join(__dirname, 'data');
+  const distDataDir = path.join(distDir, 'data');
+  if (fs.existsSync(dataDir)) {
+    if (!fs.existsSync(distDataDir)) {
+      fs.mkdirSync(distDataDir, { recursive: true });
+    }
+    const dataFiles = fs.readdirSync(dataDir);
+    for (const df of dataFiles) {
+      fs.copyFileSync(path.join(dataDir, df), path.join(distDataDir, df));
+    }
   }
 });
 
